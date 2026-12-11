@@ -1,0 +1,284 @@
+/* ============================
+   1. GLOBAL RESET & VARIABLES
+   ============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Deep Blue Gradient Background */
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    color: #e0e6ed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+/* ============================
+   2. HEADER & LOGO
+   ============================ */
+.header {
+    background: rgba(15, 32, 39, 0.8);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3); /* Subtle Gold Border */
+    padding: 20px 0;
+    text-align: center;
+    backdrop-filter: blur(10px); /* Blurs content behind header */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-section img {
+    border-radius: 50%;
+    border: 3px solid #d4af37; /* Gold border around logo */
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.logo-section img:hover {
+    transform: scale(1.05);
+}
+
+.title-section h1 {
+    font-size: 2rem;
+    color: #d4af37; /* Gold Text */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.title-section p {
+    font-size: 0.9rem;
+    color: #a0aab5;
+    letter-spacing: 1px;
+}
+
+/* ============================
+   3. NAVIGATION BAR
+   ============================ */
+.navbar {
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: #e0e6ed;
+    text-decoration: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 30px; /* Pill shape */
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    background: rgba(212, 175, 55, 0.2);
+    color: #d4af37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.1);
+}
+
+/* ============================
+   4. MAIN CONTENT (GLASS CARD)
+   ============================ */
+main {
+    flex: 1; /* Pushes footer down */
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.registration-form {
+    width: 100%;
+    max-width: 800px;
+    /* Glassmorphism Effect */
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    background-color: transparent; /* Removed block color */
+    color: #d4af37;
+    padding: 0 0 15px 0;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #d4af37;
+    text-align: center;
+}
+
+/* ============================
+   5. FORM INPUTS
+   ============================ */
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #d4af37; /* Gold Label */
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    background: rgba(0, 0, 0, 0.3); /* Dark transparent input */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+}
+
+/* Radio & Checkbox Styling */
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 20px;
+    padding-left: 5px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+    accent-color: #d4af37; /* Gold selection color */
+}
+
+/* ============================
+   6. BUTTONS
+   ============================ */
+.form-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px; /* Rounded pill buttons */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"] {
+    background: linear-gradient(45deg, #d4af37, #c5a028);
+    color: #0f2027; /* Dark text for contrast */
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+button[type="reset"] {
+    background: transparent;
+    border: 2px solid #d4af37;
+    color: #d4af37;
+}
+
+button:hover {
+    transform: translateY(-3px); /* Lift effect */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ============================
+   7. TABLE STYLING (List View)
+   ============================ */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+table th {
+    background: rgba(212, 175, 55, 0.8);
+    color: #0f2027;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+table td {
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: #e0e6ed;
+}
+
+table tr:hover td {
+    background: rgba(212, 175, 55, 0.1); /* Gold glow on hover */
+}
+
+/* ============================
+   8. FOOTER
+   ============================ */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(15, 32, 39, 0.9);
+    color: #7a8b99;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Message Boxes */
+.error-message {
+    background: rgba(255, 82, 82, 0.2);
+    border-left: 4px solid #ff5252;
+    color: #ff5252;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.success-message {
+    background: rgba(0, 230, 118, 0.2);
+    border-left: 4px solid #00e676;
+    color: #00e676;
+    padding: 15px;
+    margin-bottom: 20px;
+}

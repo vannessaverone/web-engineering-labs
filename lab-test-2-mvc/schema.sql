@@ -1,0 +1,18 @@
+-- Database for Lab Test 2 (MVC student registration)
+CREATE DATABASE IF NOT EXISTS LabTest2_BI23110283;
+USE LabTest2_BI23110283;
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  matric VARCHAR(20) NOT NULL,
+  email VARCHAR(100) NOT NULL,
+  phone VARCHAR(20),
+  age INT,
+  gender VARCHAR(10),
+  course VARCHAR(50),
+  interests VARCHAR(255),
+  remarks TEXT,
+  password VARCHAR(255) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
